@@ -10,10 +10,6 @@ def pow(x: int | float) -> int | float:
 
 def outer(x: int | float, function) -> object:
     """Return a callable that applies function to its own last result.
-
-    The first call applies function to x. Every later call applies
-    function to the value the previous call returned, so the result
-    accumulates without any global variable.
     """
     count = 0
 

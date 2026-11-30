@@ -11,10 +11,6 @@ def generate_id() -> str:
 @dataclass
 class Student:
     """A student with a derived login and a generated identifier.
-
-    The login and the identifier are not constructor arguments: they
-    carry init=False, so passing them raises a TypeError. The dataclass
-    decorator writes the __repr__, this class writes none.
     """
 
     name: str

@@ -45,10 +45,6 @@ def ft_std(values: list[float]) -> float:
 
 def ft_statistics(*args: Any, **kwargs: Any) -> None:
     """Print the statistic asked by every keyword argument.
-
-    Every value of kwargs names a statistic to compute over args. An
-    empty args prints ERROR once per keyword argument. A value that
-    names no known statistic prints nothing.
     """
     operations = {
         "mean": ft_mean,

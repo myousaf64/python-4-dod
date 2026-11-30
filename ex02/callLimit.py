@@ -3,9 +3,6 @@ from typing import Any
 
 def callLimit(limit: int):
     """Return a decorator that blocks a function above a call limit.
-
-    The counter lives in the closure of callLimit, so every decorated
-    function keeps its own independent counter.
     """
     count = 0
 
